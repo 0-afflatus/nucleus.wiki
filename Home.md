@@ -1,6 +1,6 @@
 # What's the point of another modding base?
 
-This is literally just a remix of Minetest Game (MTG). The main point of it is to reorganise the mod / folder structure to make it much easier to add, remove or customise individual parts. It's an exercise in splitting up the monolithic 'default' mod whilst maintaining a degree of compatibility with MTG. Nucleus is currently an alpha release candidate, so while I encourage you to experiment, explore and do your best to break it, I don't recommend forking it as a basis for new projects yet.
+![Nucleus](http://pathilorra.co.uk/minetest/nucleus_inside.png) This is literally just a remix of Minetest Game (MTG). The main point of it is to reorganise the mod / folder structure to make it much easier to add, remove or customise individual parts. It's an exercise in splitting up the monolithic 'default' mod whilst maintaining a degree of compatibility with MTG. Nucleus is currently an alpha release candidate, so while I encourage you to experiment, explore and do your best to break it, I don't recommend forking it as a basis for new projects yet.
 
 ## Aims
 
