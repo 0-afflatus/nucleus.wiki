@@ -26,3 +26,4 @@ I'm aiming for a tech-level between Iron Age and Early Medieval (pre-gunpowder).
 Nucleus isn't a game, it's a 4D multiplayer voxel modelling environment in which building games is one of many possibilities. It is not intended to be used as a stand-alone application, but as a base for creating more fully featured 4D-MVMEs or games.
 
 Nucleus lacks challenges or goals deliberately and has a more abundant mapgen in order to facilitate open-ended exploration and experimentation.
+![Nucleus landscape](http://pathilorra.co.uk/minetest/nucleus_outside.png)
